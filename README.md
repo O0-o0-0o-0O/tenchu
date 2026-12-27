@@ -1,5 +1,9 @@
 tenchu & 天誅
 
+[英語版README](./README_en.md)
+
+[中国語版README](./README_zh.md)
+
 ## セットアップ
 
 ```bash
